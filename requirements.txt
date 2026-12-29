@@ -1,0 +1,8 @@
+# Reconstructed baseline environment dependencies referenced in the source report.
+# Original pinned requirements.txt was not present in the source archive.
+numpy
+pandas
+scikit-learn
+matplotlib
+seaborn
+jupyter

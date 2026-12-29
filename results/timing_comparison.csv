@@ -1,0 +1,9 @@
+protocol,model,train_seconds,predict_seconds,flows_scored_per_second
+A,Logistic Regression,2.7,0.3,3561467
+A,Decision Tree,6.5,0.0,41630859
+A,Random Forest,21.0,0.3,3341796
+A,Isolation Forest,2.6,5.3,187966
+B,Logistic Regression,5.2,0.2,3804273
+B,Decision Tree,19.1,0.0,26501186
+B,Random Forest,27.0,0.4,2120792
+B,Isolation Forest,2.8,5.8,131520

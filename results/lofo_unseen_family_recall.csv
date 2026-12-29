@@ -1,0 +1,7 @@
+held_out_family,logistic_regression,decision_tree,random_forest,isolation_forest
+DoS,0.1951,0.2986,0.8324,0.1526
+DDoS,0.6301,0.5073,0.7785,0.1541
+PortScan,0.0111,0.1211,0.0247,0.0059
+Bot,0.0000,0.0000,0.0000,0.0051
+Web attacks,0.0028,0.8745,0.9711,0.0000
+Brute force (Patator),0.2107,0.0645,0.2784,0.0019

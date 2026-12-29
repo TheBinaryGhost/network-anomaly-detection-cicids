@@ -1,0 +1,9 @@
+protocol,model,recall_at_1pct_fpr,recall_at_5pct_fpr
+A,Logistic Regression,0.5045,0.5939
+A,Decision Tree,0.3747,0.5868
+A,Random Forest,0.4279,0.6581
+A,Isolation Forest,0.0000,0.2396
+B,Logistic Regression,0.8720,0.9789
+B,Decision Tree,0.9994,0.9994
+B,Random Forest,0.9999,1.0000
+B,Isolation Forest,0.1149,0.6923

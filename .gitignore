@@ -1,0 +1,23 @@
+# Large raw datasets (CICIDS2017 CSVs)
+data/
+raw_data/
+*.pcap
+*.pcapng
+MachineLearningCVE/
+*.zip
+
+# Python / Jupyter
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Secrets & local OS files
+.env
+.env.*
+!.env.example
+.DS_Store
+Thumbs.db
+*.pem
+*.key

@@ -1,0 +1,5 @@
+model,temporal_a_f1,random_b_f1,b_minus_a_gap
+Decision Tree,0.5351,0.9958,0.4607
+Isolation Forest,0.3745,0.1990,-0.1755
+Logistic Regression,0.6682,0.9085,0.2403
+Random Forest,0.7090,0.9755,0.2665
