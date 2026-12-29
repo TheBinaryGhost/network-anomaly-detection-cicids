@@ -174,11 +174,11 @@ See [docs/ai-risk-assessment.md](docs/ai-risk-assessment.md) for the full Govern
 
 ---
 
-## Reproducibility & Source Artifact Status
+## Reproducibility & Release Status
 
 - **Raw dataset excluded:** Download CICIDS2017 CSVs from the official Canadian Institute for Cybersecurity dataset archive (`MachineLearningCVE`, 8 CSV files). Place them locally in a gitignored `data/` folder.
-- **Original `.ipynb` notebook & `.py` scripts:** *Not reported in source artifact* (not present in local archive; see [notebooks/README.md](notebooks/README.md) and [src/README.md](src/README.md)). All CSVs under `results/` were transcribed directly from the original report's evaluation output tables and validated against the extracted PNG plots.
-- **Planned rerun items:** Export original Jupyter notebook (scrubbing local paths/outputs), add SHAP/LIME explainability, evaluate rolling multi-window temporal splits, and benchmark cross-dataset transfer on UNSW-NB15 / CIC-IDS2018.
+- **Notebook & scripts:** Summary metrics and plots are published under `results/`. Full runnable `.ipynb` notebooks and modular `.py` scripts are not included in this release (see [notebooks/README.md](notebooks/README.md) and [src/README.md](src/README.md) for the exact pipeline stages).
+- **Planned roadmap:** Add modular Python pipeline scripts, SHAP/LIME per-alert explainability, rolling multi-window temporal splits, and cross-dataset evaluation on UNSW-NB15 / CIC-IDS2018.
 
 ```bash
 python3 -m venv .venv

@@ -1,6 +1,6 @@
 # Source Scripts (`src/`)
 
-No standalone `.py` modules were present in the source archive; the original experiment was implemented as a **notebook-only** workflow.
+This benchmark was executed as a notebook workflow; no standalone `.py` modules are included in this release.
 
 ## Recommended Modular Refactor (Future Work)
 

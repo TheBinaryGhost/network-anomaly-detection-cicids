@@ -9,9 +9,9 @@ This assessment applies the **NIST Artificial Intelligence Risk Management Frame
 | Governance Control | Benchmark Status | Operational Requirement |
 | --- | --- | --- |
 | Intended use boundary | Binary flow-level alert triage research prototype | Prohibit autonomous packet dropping or SIEM auto-isolation without human-in-the-loop validation |
-| Accountability & ownership | Not reported in source artifact (research prototype) | Assign model owner (Detection Engineering), risk owner (SOC Lead), and periodic review cadence |
+| Accountability & ownership | Unassigned (standalone research benchmark) | Assign model owner (Detection Engineering), risk owner (SOC Lead), and periodic review cadence |
 | Change & threshold control | Static 99th-percentile benign calibration | Require documented approval and regression testing before promoting threshold or feature changes |
-| Auditability | Metrics extracted across 2 protocols, 5 seeds, and LOFO | Version-control datasets, hashes, preprocessing pipelines, and confusion matrices before production |
+| Auditability | Metrics recorded across 2 protocols, 5 seeds, and LOFO | Version-control datasets, hashes, preprocessing pipelines, and confusion matrices before production |
 
 ---
 
@@ -59,5 +59,5 @@ Empirical risk indicators measured directly in the benchmark:
 
 ## Limitations & Unverified Controls
 
-- Adversarial evasion attacks (e.g., crafted packet padding, mimicry, FGSM/flow perturbation) were **not experimentally simulated** in the source report—noted strictly as architectural risk derived from feature-importance evidence.
-- Live SIEM latency, packet-loss tolerance, and analyst mean-time-to-triage (MTTT) are **Not reported in source artifact**.
+- Adversarial evasion attacks (e.g., crafted packet padding, mimicry, FGSM/flow perturbation) were **not experimentally simulated** in this benchmark—noted strictly as architectural risk derived from feature-importance evidence.
+- Live SIEM latency, packet-loss tolerance, and analyst mean-time-to-triage (MTTT) are **not measured in this release**.

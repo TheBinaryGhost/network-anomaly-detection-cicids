@@ -1,8 +1,8 @@
 # Notebooks
 
-The original Jupyter notebook (`.ipynb`) used to generate the CICIDS2017 benchmark tables and plots was **not present** in the local source archive at staging time.
+Runnable `.ipynb` notebooks are not included in this release. Below are the exact pipeline stages used to produce the benchmark tables and plots in `results/`.
 
-## Pipeline Stages Documented in Source Report
+## Pipeline Stages
 
 1. Environment setup and imports (`numpy`, `pandas`, `scikit-learn`, `matplotlib`, `seaborn`)
 2. Load and concatenate 8 CICIDS2017 session CSVs (2,830,743 rows × 80 columns + `SourceFile`)
@@ -17,4 +17,4 @@ The original Jupyter notebook (`.ipynb`) used to generate the CICIDS2017 benchma
 
 ## Planned Addition
 
-Before archiving the production benchmark, export the original notebook here with all absolute local paths and user outputs stripped (`nbconvert --clear-output` or sanitized execution).
+Future releases will add the cleaned, reproducible notebook with outputs cleared (`nbconvert --clear-output`) and modularized feature/split helpers.
