@@ -151,8 +151,9 @@ Infiltration (36 flows), SQL Injection (21 flows), and Heartbleed (11 flows) wer
 | B | Random Forest | 27.0 | 0.4 | 2,120,792 |
 | B | Isolation Forest | 2.8 | 5.8 | 131,520 |
 
-### Additional Visual Diagnostics
+### Additional Visual Diagnostics & Executed Outputs
 
+- [Full sanitized benchmark report (PDF)](docs/benchmark-report.pdf)
 - [Confusion matrices (Protocol A)](results/figures/confusion-matrices-protocol-a.png)
 - [ROC and Precision-Recall curves (Protocol A)](results/figures/roc-pr-curves-protocol-a.png)
 - [Attack-specific recall heatmap](results/figures/attack-specific-recall.png)
@@ -160,6 +161,17 @@ Infiltration (36 flows), SQL Injection (21 flows), and Heartbleed (11 flows) wer
 - [Feature correlation heatmap](results/figures/feature-correlation-heatmap.png)
 - [Built-in feature importance (RF/DT)](results/figures/builtin-feature-importance.png)
 - [Permutation importance (Random Forest)](results/figures/permutation-importance-rf.png)
+- [Dataset initial exploration output](results/figures/dataset-initial-exploration.png)
+- [Raw class distribution](results/figures/raw-class-distribution.png)
+- [Negative sentinel values audit](results/figures/negative-values-audit.png)
+- [Feature reduction & memory optimization](results/figures/feature-reduction-memory-opt.png)
+- [Cleaned attack distribution](results/figures/cleaned-attack-distribution.png)
+- [Leakage audit output](results/figures/leakage-audit-output.png)
+- [Hyperparameter tuning output](results/figures/hyperparameter-tuning-output.png)
+- [Session-level FPR analysis](results/figures/session-fpr-analysis.png)
+- [Recall at fixed FPR output](results/figures/recall-at-fixed-fpr-output.png)
+- [Timing comparison table](results/figures/timing-comparison-table.png)
+- [Five-seed stability output](results/figures/five-seed-stability-output.png)
 
 ---
 
