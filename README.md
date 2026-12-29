@@ -153,7 +153,6 @@ Infiltration (36 flows), SQL Injection (21 flows), and Heartbleed (11 flows) wer
 
 ### Additional Visual Diagnostics & Executed Outputs
 
-- [Full sanitized benchmark report (PDF)](docs/benchmark-report.pdf)
 - [Confusion matrices (Protocol A)](results/figures/confusion-matrices-protocol-a.png)
 - [ROC and Precision-Recall curves (Protocol A)](results/figures/roc-pr-curves-protocol-a.png)
 - [Attack-specific recall heatmap](results/figures/attack-specific-recall.png)
